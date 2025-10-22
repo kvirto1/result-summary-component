@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    font-family: url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+}
+
+body{
+    background-color: #ecf2ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: HankenGrotesk;
+}
+
+.main{
+    width: 736px;
+    height: 512px;
+    border-radius: 32px;
+    box-shadow: 0 30px 60px 0 rgba(61, 108, 236, 0.15);
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.leftVisual{
+    width: 368px;
+    height: 512px;
+    padding: 38px 54px 46px;
+    border-radius: 32px;
+    background-image: linear-gradient(to bottom, #75f, #6943ff, #2f2ce9);
+    box-sizing: border-box;
+    position: relative;
+    top: -24px;
+}
+
+.yourResult{
+    width: 125px;
+    height: 31px;
+    margin: 0 70px 35px 65px;
+    font-size: 24px;
+    color: #d9d9d9;
+}
+
+.oval{
+    width: 200px;
+    height: 200px;
+    border-radius: 111px;
+    padding: 55px 60px 46px 59px;
+    margin: 35px 30px 28px;
+    box-sizing: border-box;
+    background-image: linear-gradient(to bottom, #4d21c9, rgba(63, 33, 201, 0.64) 33%, rgba(37, 33, 201, 0) 67%, rgba(37, 33, 201, 0) 67%);
+}
+
+.oval > .mainNumber{
+    font-size: 72px;
+    margin: 0 0 4px;
+    font-weight: 800;
+    line-height: 1;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.oval > .maxNumber{
+    opacity: 0.52;
+    font-size: 18px;
+    color: #cac9ff;
+    margin: 4px 15px 0 14px;
+}
+
+.great{
+    margin: 0 91px 14px 86px;
+    font-size: 32px;
+    color: #fff;
+}
+
+.text{
+    font-size: 18px;
+    font-weight: 500;
+    color: #cac9ff;
+    margin: 14px 0 0;
+}
+
+h1{
+    margin: 0 184px 28px 0;
+    font-size: 24px;
+    color: #303b59;
+    margin-top: 37px;
+}
+
+.summeryReaction, .summeryMemory, .summeryVerbal, .summeryVisual{
+    width: 284px;
+    height: 56px;
+    padding: 17px 16px 16px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 40px 16px 0;
+}
+
+/* colour */
+
+.summeryReaction{
+    background-color: #fff7f7;
+}
+.summeryMemory{
+    background-color: #fffcf4;
+}
+.summeryVerbal{
+    background-color: #f3fcfa;
+}
+.summeryVisual{
+    background-color: #f4f5fd;
+}
+
+
+
+.icon{
+    width: 20px;
+    height: 20px;
+    margin: 1px 12px 2px 0;
+}
+
+.name{
+    margin: 0 15px 0 0;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.score{
+    margin: 0 8px 0 0;
+    font-size: 18px;
+    color: #303b59;
+    font-weight: bold;
+}
+
+.maxScore{
+    opacity: 0.5;
+    font-size: 18px;
+    font-weight: bold;
+    color: #303b59;
+}
+
+.continue{
+    width: 288px;
+    height: 56px;
+    margin: 36px 0 0;
+    padding: 17px 107px 16px 106px;
+    border-radius: 128px;
+    background-color: #303b59;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.continue:hover{
+    background-image: linear-gradient(to bottom, #75f, #6943ff, #2f2ce9);
+}
